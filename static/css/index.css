@@ -14,13 +14,106 @@ body {
   font-family: 'Google Sans', sans-serif;
 }
 
-.publication-authors {
-  font-family: 'Google Sans', sans-serif;
-}
-
 /* keep the ² in A²-VLA from pushing the line height apart */
 sup {
   font-size: 0.6em;
   line-height: 0;
   vertical-align: super;
+}
+
+.main-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 2px solid #bbb;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.main-video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.abstract-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.figure {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.figure-caption {
+  margin-top: 11px;
+  color: #666;
+}
+
+.paper-header {
+  padding-bottom: 1rem;
+}
+
+.paper-title {
+  max-width: 60rem;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.25;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.paper-authors {
+  font-size: 1.5rem;
+  color: #363636;
+}
+
+.paper-authors span {
+  display: inline-block;
+  margin: 0 0.25rem;
+  white-space: nowrap;
+}
+
+.paper-affiliation {
+  color: #363636;
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.paper-logo {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.25rem;
+}
+
+.paper-logo img {
+  display: block;
+  height: 72px;
+  width: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media screen and (max-width: 768px) {
+  .paper-title {
+    font-size: 1.6rem !important;
+  }
+
+  .paper-authors {
+    font-size: 1.15rem;
+  }
+
+  .paper-affiliation {
+    font-size: 1rem;
+  }
 }
