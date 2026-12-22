@@ -87,3 +87,16 @@ sup {
     font-size: min(2rem, 100cqi / 12.6);
   }
 }
+
+/* arXiv button, as on visir-parkour.github.io */
+.paper-links {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.paper-links .icon {
+  margin-right: 0.15rem;
+}
